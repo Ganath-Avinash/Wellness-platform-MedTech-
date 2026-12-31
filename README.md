@@ -2,6 +2,8 @@
 
 **A web app for keeping track of sleep, activity, water, mood and doctor's appointments.** Plain HTML, CSS and JavaScript, with Firebase for sign-in and storage.
 
+**[Open the live app](https://ganath-avinash.github.io/Wellness-platform-MedTech-/)**
+
 | Page | What it does |
 |---|---|
 | `index.html` | Sign up and log in |
